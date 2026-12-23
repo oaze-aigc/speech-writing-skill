@@ -1,0 +1,7 @@
+name: speech_writing
+version: 0.1.0
+trigger: 帮我写演讲稿
+description: 演讲稿——写能站上台念的演讲稿：竞聘、汇报、婚礼致辞、毕业演讲、TED式分享、即兴发言提纲。按口头表达的规律组织——听得懂、记得住、有情绪起伏，并标注停顿与重音。
+language: zh-CN
+license: MIT
+author: oaze-aigc
